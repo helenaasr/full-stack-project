@@ -1,0 +1,17 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+}
+
+model Resposta {
+  id        String   @id @default(cuid())
+  idade     Int
+  musica    String   @db.Text
+  jogos     String   @db.Text
+  series    String   @db.Text
+  filmes    String   @db.Text
+  createdAt DateTime @default(now())
+}
