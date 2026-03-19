@@ -1,16 +1,61 @@
-# React + Vite
+# TasteLab
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação web para coleta e análise de preferências culturais dos usuários.
 
-Currently, two official plugins are available:
+O projeto tem como objetivo reunir dados como idade e gostos musicais para explorar possíveis correlações entre perfis culturais.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## Identidade Visual
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+O logo do projeto foi desenvolvido manualmente, explorando uma estética que remete a laboratório e análise de dados, alinhando o conceito de cultura + experimentação.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tecnologias
+
+### Frontend
+- React
+- Vite
+- JavaScript
+- CSS
+
+### Backend (estrutura iniciada)
+- Node.js
+- Prisma ORM
+- MySQL
+
+### Outros
+- ESLint
+- Git 
+
+---
+
+## Funcionalidades
+
+- Formulário de preferências culturais
+- Seleção de gêneros musicais
+- Coleta de dados dos usuários
+- Estrutura preparada para integração com banco de dados
+- Base para análise de correlações entre dados
+
+---
+
+## Objetivo do Projeto
+
+Transformar dados simples de usuários em possíveis insights, como:
+
+- Gêneros musicais mais populares
+- Relação entre idade e preferências
+- Possíveis correlações entre estilos musicais
+
+---
+
+## Status do Projeto
+
+O frontend está funcional.
+
+A estrutura de backend foi iniciada (Node.js, Prisma e MySQL), mas não foi finalizada. Atualmente, o projeto não possui integração completa com banco de dados.
+
+---
+
